@@ -1,0 +1,133 @@
+# ==========================
+# 系统文件（所有系统通用）
+# ==========================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# ==========================
+# IDE / 编辑器
+# ==========================
+.idea/
+*.iws
+*.iml
+*.ipr
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+.vs/
+*.swp
+*.swo
+*~
+
+# ==========================
+# 构建 / 依赖 / 缓存
+# ==========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+.cache/
+.parcel-cache/
+.next/
+.nuxt/
+.angular/
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ==========================
+# 前端构建产物
+# ==========================
+dist/
+build/
+output/
+public/dist/
+*.local
+coverage/
+.umi/
+.umi-production/
+
+# ==========================
+# Java / Maven / Gradle
+# ==========================
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+*.log
+
+# ==========================
+# Python
+# ==========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ==========================
+# Go
+# ==========================
+/bin/
+/vendor/
+/gen/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# ==========================
+# 后端通用
+# ==========================
+logs/
+*.log
+temp/
+tmp/
+*.tmp
+*.bak
+*.swp
+*.pid
+*.seed
+*.pid.lock
+
+# ==========================
+# 数据库 / 本地数据
+# ==========================
+*.db
+*.sqlite
+*.sqlite3
+.mysql_history
+.postgresql_history
+dump.rdb
+
+# ==========================
+# 其他
+# ==========================
+.dockerignore
+*.pid
+*.seed
